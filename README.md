@@ -27,6 +27,18 @@ On first launch you'll get prompts for two permissions:
 
 System Settings → Privacy & Security → grant access to `eidos-ping-app` under both sections. If you rebuild a non-codesigned version, macOS may ask again; the build script's ad-hoc codesign is what stops that.
 
+## macOS Space-switch shortcut (one-time)
+
+Clicking *Open* navigates you to the Space the host window is on by simulating your **Move left/right a space** Mission Control keystroke. macOS ships this shortcut **disabled by default**, so even though it has a key binding assigned (e.g. `⌃←` / `⌃→`), nothing happens until you flip the toggle.
+
+System Settings → Keyboard → Keyboard Shortcuts → Mission Control → enable both:
+- **Move left a space**
+- **Move right a space**
+
+You don't have to use the default binding — change either to whatever you like (`⌥⌘←` / `⌥⌘→`, etc.). The app reads your actual binding from `~/Library/Preferences/com.apple.symbolichotkeys.plist` at click time, so it always tracks whatever you have configured. No restart needed when you change it.
+
+If both shortcuts are disabled, *Open* will still activate the host app but won't change Spaces.
+
 ## Wiring it up to eidos
 
 In your project's `.eidos-config.yaml` set the binary path:

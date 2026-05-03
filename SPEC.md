@@ -94,6 +94,8 @@ bin/eidos-ping-app        # built artifact, .gitignore'd
 
 ## Friction
 
+- macOS ships the **Move left/right a space** shortcuts disabled by default (System Settings → Keyboard → Keyboard Shortcuts → Mission Control). Without them enabled, the simulated keystroke is silently dropped. Documented in the README; the app reads the user's actual binding so any chosen key combination works once the shortcuts are toggled on.
+
 - Requires Xcode Command Line Tools for `swiftc`. No CLT → no build → graceful degradation: `ping.sh` still appends JSONL and fires Notification Center entries, just no menubar UI.
 - Two permission prompts on first run (Accessibility, Screen Recording). Ad-hoc codesigning preserves the grant across rebuilds; a fresh-build-with-different-flags can still invalidate.
 - Single shared aggregator: a crash takes down all sessions' UI until the next ping re-spawns it.
