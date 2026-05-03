@@ -1,6 +1,6 @@
 # eidos-ping (macOS)
 
-Menubar app that aggregates pings from one or more Claude Code sessions running with the [eidos](https://github.com/ltOgt/eidos) plugin and surfaces them as toasts plus a clickable popover. macOS-only.
+Menubar app that aggregates pings from one or more Claude Code sessions running with the [eidos](https://github.com/agenticnotetaking/eidos) plugin and surfaces them as toasts plus a clickable popover. macOS-only.
 
 ## What it does
 
